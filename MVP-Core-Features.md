@@ -1,6 +1,6 @@
 # Dreambuddy Core Features
 
-## 1. Dream Journal
+## 1. Dream Calendar & Journal
 * Create new dream entries with content and lucid status
 * View dreams in calendar format
 * Update dream entries (content, title, tags)
