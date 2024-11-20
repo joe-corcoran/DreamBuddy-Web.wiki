@@ -38,7 +38,16 @@ _While on any page of the site:_
 
 ***
 
-# 1. Dream Journal
+# 1. Dream Calendar & Journal
+
+## Quick Dream Entry
+As a logged in user, I want to be able to quickly record dreams from the home page.
+_When I'm on the / (home) page:_
+* I can access a quick journal entry form
+* I can write dream content and mark if it was lucid
+* I can save the dream which automatically adds it to my calendar
+* So that I can easily record dreams as soon as I wake up
+
 ## Create Dream Entry
 As a logged in user, I want to be able to record new dreams.
 
@@ -72,6 +81,38 @@ _When I'm on the /dreams/:id page:_
 * I can click "Delete" to permanently remove a dream entry.
 * So that I can remove dreams I no longer want to keep in my journal.
 
+## Calendar View
+As a logged in user, I want to see all my dreams organized in a calendar.
+_When I'm on the /calendar page:_
+* I can view a monthly calendar with color-coded tag indicators for each dream
+* I can see lucid dreams marked with a special indicator
+* I can use the tag legend to filter dreams by theme/tag
+* I can navigate between months using arrows
+* So that I can visualize my dream patterns and find specific dreams easily
+
+## Dream Details
+As a logged in user, I want to access comprehensive dream information.
+_When I'm on the /calendar/:id page:_
+* I can see expandable sections for dream content, dreamscape, and interpretations
+* I can navigate between days using arrows
+* I can access all dream-related information in one place
+* So that I can view and manage all aspects of a dream entry
+
+## Generate Insight from Calendar
+As a logged in user, I want to generate insights directly from the calendar view.
+_When I'm on the /calendar/:id page:_
+* I can click "Generate Insight" in the interpretations section
+* I can select an interpretation category
+* I can generate an AI-powered insight for the current dream
+* So that I can easily analyze individual dreams
+
+## Generate Dreamscape from Calendar
+As a logged in user, I want to create dreamscapes directly from the calendar view.
+_When I'm on the /calendar/:id page:_
+* I can click "Generate Dreamscape" in the dreamscape section
+* I can generate an AI image based on the dream content
+* I can preview and save the generated image
+* So that I can visualize my dreams immediately after reviewing them
 
 ***
 
