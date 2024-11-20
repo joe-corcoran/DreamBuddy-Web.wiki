@@ -1,7 +1,6 @@
 # Dreambuddy Core Features
 
-
-## Dream Journal
+## 1. Dream Journal
 * Create new dream entries with content and lucid status
 * View dreams in calendar format
 * Update dream entries (content, title, tags)
@@ -12,7 +11,7 @@
 > * Date organization
 
 
-## Dream Insights
+## 2. Dream Insights
 * Generate AI insights from dreams
 * View all insights with category filtering
 * Edit/refine generated insights
@@ -20,10 +19,32 @@
 * Categories: spiritual, emotional, actionable, lucid, practical
 * Associate insights with specific dreams or date ranges
 
-## Dreamscape Generation
+## 3. Dreamscape Generation
 * Generate AI images from dream content
 * View all dreamscapes in gallery
 * Regenerate/modify dreamscape images
 * Delete dreamscape images
 * Chronological organization
 * Full-screen view capability
+
+
+***
+# Dreambuddy Bonus Features
+
+## 4. Reality Check System
+* Log daily reality checks
+* Track reality check history
+* Set reality check reminders
+* View reality check statistics
+
+## 5. Advanced Search and Analytics
+* Search dreams by content/tags
+* Filter insights by category/date
+* Track lucid dream frequency
+* Analyze dream patterns and themes
+
+## 6. Dream Buddy Evolution
+* Track journaling streaks
+* Evolve companion based on activity
+* Achievement system
+* Visual progress representation
