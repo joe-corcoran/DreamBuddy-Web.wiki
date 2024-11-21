@@ -1,0 +1,6 @@
+![Dream Calendar Page -calendar-id](https://github.com/user-attachments/assets/fe3ceb03-9ca6-494f-9897-036c101d4e4b)
+![Dream Details Page -calendar-id-date](https://github.com/user-attachments/assets/3f7e390b-df3a-4052-8a42-2dc0f58ea57c)
+![HomePage](https://github.com/user-attachments/assets/3bf79c1c-63cb-445e-a513-c085ffb949ca)
+![Journal Dream Page](https://github.com/user-attachments/assets/f85ba722-a875-47d6-ad10-22b0e2e784f6)
+![My Dreamscapes Page](https://github.com/user-attachments/assets/5f9fd1e7-44c2-46e5-b237-71e7e46b9685)
+![My Insights Page](https://github.com/user-attachments/assets/f803128a-30fe-4662-8f24-05071b87f9d3)
