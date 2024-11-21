@@ -192,7 +192,7 @@ _When I'm on the /dreamscapes/:id page:_
 * So that I can manage my gallery and remove unwanted images.
 
 
-#3 Dream Buddy Character
+# 4 Dream Buddy Character
 
 ## View Current Character
 As a logged in user, I want to see my evolving dream buddy character.
