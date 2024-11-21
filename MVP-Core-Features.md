@@ -27,24 +27,23 @@
 * Chronological organization
 * Full-screen view capability
 
+## 4. Dream Buddy Evolution
+* Track journaling streaks
+* Evolve companion based on activity
+* Achievement system
+* Visual progress representation
 
 ***
 # Dreambuddy Bonus Features
 
-## 4. Reality Check System
+## 5. Reality Check System
 * Log daily reality checks
 * Track reality check history
 * Set reality check reminders
 * View reality check statistics
 
-## 5. Advanced Search and Analytics
+## 6. Advanced Search and Analytics
 * Search dreams by content/tags
 * Filter insights by category/date
 * Track lucid dream frequency
 * Analyze dream patterns and themes
-
-## 6. Dream Buddy Evolution
-* Track journaling streaks
-* Evolve companion based on activity
-* Achievement system
-* Visual progress representation
