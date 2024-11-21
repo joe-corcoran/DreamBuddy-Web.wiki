@@ -210,7 +210,7 @@ _When I log dreams consistently:_
 * I can view my progress towards the next evolution stage
 * So that I have motivation to maintain my dream journaling habit
 
-##View Evolution Stages
+## View Evolution Stages
 As a logged in user, I want to understand the character evolution system.
 _When I'm on the /evolution page:_
 * I can see all possible character stages
