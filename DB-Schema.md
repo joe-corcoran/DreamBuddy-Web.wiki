@@ -1,3 +1,3 @@
-![DreamBuddy_DB_Schema](https://github.com/user-attachments/assets/76a3a27c-e16c-404a-81e2-34ed9a137794)
+![Untitled (1)](https://github.com/user-attachments/assets/4a1d746a-f4fc-4c72-b910-c4fe659fcacb)
 
 ***
