@@ -190,3 +190,38 @@ As a logged in user, I want to be able to delete my dreamscapes.
 _When I'm on the /dreamscapes/:id page:_
 * I can click "Delete" to permanently remove a dreamscape.
 * So that I can manage my gallery and remove unwanted images.
+
+
+#3 Dream Buddy Character
+
+## View Current Character
+As a logged in user, I want to see my evolving dream buddy character.
+_When I'm on the / (home) page:_
+* I can see my current character's animation
+* I can view my streak count and happiness level
+* I can see how many days until next evolution
+* So that I can track my dream journaling progress visually
+
+## Character Evolution
+As a logged in user, I want my character to evolve as I maintain my streak.
+_When I log dreams consistently:_
+* I can see my happiness bar increase with each daily entry
+* I can see my character evolve at specific streak milestones
+* I can view my progress towards the next evolution stage
+* So that I have motivation to maintain my dream journaling habit
+
+##View Evolution Stages
+As a logged in user, I want to understand the character evolution system.
+_When I'm on the /evolution page:_
+* I can see all possible character stages
+* I can view the requirements for each evolution
+* I can preview different character animations
+* So that I can understand my progress goals
+
+## Streak Management
+As a logged in user, I want to maintain my journaling streak.
+_When I'm on the / (home) page:_
+* I can see when I need to log my next dream
+* I receive notifications if I haven't logged a dream
+* I can see my current streak status
+* So that I don't break my character's evolution progress
